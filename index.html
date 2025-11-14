@@ -1,0 +1,100 @@
+<!-- File: index.html -->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="index.css" />
+        <!-- TODO 1: Add a favicon and a title -->
+        <title>My Portfolio</title>
+        <link rel="icon" type="image/svg+xml" href="https://cdn.jsdelivr.net/npm/emoji-datasource-apple/img/apple/64/2615.png" />
+        <link rel="alternate icon" href="https://cdn.jsdelivr.net/npm/emoji-datasource-apple/img/apple/64/2615.png" />
+    </head>
+    <body>
+        <nav>
+            <!-- TODO 2: Add an logo and a name -->
+            <a href="./" id="logo">
+                <img src="https://cdn.jsdelivr.net/npm/heroicons@2.0.18/24/outline/computer-desktop.svg" alt="Computer Logo" />
+                Keith Wong
+            </a>
+
+            <button id="anchor-list-trigger" onclick="toggleAnchorList()">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentcolor">
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M 3 6 h 18 M 3 12 h 18 M 3 18 h 18" />
+                </svg>
+            </button>
+
+            <!-- TODO 3: Add the URL to your GitHub Pages repository -->
+            <ul id="anchor-list" href="https://github.com/4everlast/4everlast.github.io">
+                <li><a>GitHub</a></li>
+            </ul>
+        </nav>
+
+        <div id="section-container">
+            <section id="hero">
+                <!-- TODO 4: Assign an h1 heading and a short description about you -->
+                <!-- TODO 4: Replace the 2 <span>...</span> tags with 2 appropriate tags -->
+                <div>
+                    <h1>Keith Wong</h1>
+                    <p>Computer Science Student | Website Developer | Table Tennis Lover</p>
+                </div>
+                <!-- TODO 4: Add an avatar -->
+                <img id="avatar" src="assets/portrait.jpeg" alt="Keith Wong" />
+            </section>
+
+            <hr />
+
+            <section id="about">
+                <h2>About</h2>
+                <!-- TODO 5: A short paragraph about you -->
+                <p>I am Keith, a year 1 student studying Dual Degree Program in Technology and Management in HKUST. I love programming, table tennis, and doing creative stuff!</p>
+            </section>
+
+            <hr />
+
+            <section id="skills">
+                <h2>Skills</h2>
+                <!-- TODO 6: Elaborate more skills using HTML elements -->
+                <div id="skill-set"> 
+                    <div class="skill">
+                        <img src="https://cdn.jsdelivr.net/npm/heroicons@2.0.18/24/outline/code-bracket.svg" alt="Code Icon" />
+                        <span>Programming</span>
+                    </div>
+                    <div class="skill">
+                        <img src="https://cdn.jsdelivr.net/npm/heroicons@2.0.18/24/outline/trophy.svg" alt="Table Tennis Icon" />
+                        <span>Table Tennis</span>
+                    </div>
+                    <div class="skill">
+                        <img src="https://cdn.jsdelivr.net/npm/heroicons@2.0.18/24/outline/paint-brush.svg" alt="Design Icon" />
+                        <span>Design</span>
+                    </div>
+                    <div class="skill">
+                        <img src="https://cdn.jsdelivr.net/npm/heroicons@2.0.18/24/outline/musical-note.svg" alt="Music Icon" />
+                        <span>Music</span>
+                    </div>
+                </div>
+            </section>
+
+            <hr />
+
+            <section id="contact">
+                <h2>Contact</h2>
+                <!-- TODO 7: Put your HKUST email without the domain -->
+                <p>klkwongad</p>
+            </section>
+        </div>
+
+        <footer>An assessment for COMP 4900 (Fall 2025)</footer>
+
+        <script>
+            function toggleAnchorList() {
+                const anchor_list = document.getElementById("anchor-list");
+                if (window.getComputedStyle(anchor_list).getPropertyValue("--show-anchor-list") == "none") {
+                    anchor_list.style.setProperty("--show-anchor-list", "block");
+                }
+                else {
+                    anchor_list.style.setProperty("--show-anchor-list", "none");
+                }
+            }
+        </script>
+    </body>
+</html>
